@@ -2,15 +2,64 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "temp_website",
+    "title": "Kim Beom Su",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "YO-YO\nHello"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "I enjoy building automation workflows, exploring AI technologies, and developing data-driven solutions that improve efficiency and user experience.\n\n\n\n\n🤖 Interested in AI & Machine Learning\n⚙️ Experience with Power Automate\n💻 Learning Data Engineering & Analytics\n🚀 Aspiring AI Engineer / Data Scientist\n\n\n\n\n\n\nPython\nR Programming\nSQL\nPower Automate\nHTML/CSS\nData Visualization\n\n\n\n\n\n\n\n\n\n\n\n\n📧 Email: 2502263@sit.singaporetech.edu.sg\n💼 GitHub: https://kimnewpsysk1t.github.io/kimbs-ac.github.io/"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Kim Beom Su",
+    "section": "",
+    "text": "🤖 Interested in AI & Machine Learning\n⚙️ Experience with Power Automate\n💻 Learning Data Engineering & Analytics\n🚀 Aspiring AI Engineer / Data Scientist"
+  },
+  {
+    "objectID": "index.html#technical-skills",
+    "href": "index.html#technical-skills",
+    "title": "Kim Beom Su",
+    "section": "",
+    "text": "Python\nR Programming\nSQL\nPower Automate\nHTML/CSS\nData Visualization\n\n:::\n:::"
+  },
+  {
+    "objectID": "index.html#ai-automation-projects",
+    "href": "index.html#ai-automation-projects",
+    "title": "Kim Beom Su",
+    "section": "AI & Automation Projects",
+    "text": "AI & Automation Projects\n\nSEAL Automation System\nBuilt workflow automation using Power Automate Desktop for: - Bulk records entry - Leadership appointment processing - CCA award management\n\n\nData Analytics Exploration\nWorked with R and visualization tools to analyze datasets and create meaningful insights."
+  },
+  {
+    "objectID": "about.html#about-me",
+    "href": "about.html#about-me",
+    "title": "About",
+    "section": "",
+    "text": "🤖 Interested in AI & Machine Learning\n⚙️ Experience with Power Automate\n💻 Learning Data Engineering & Analytics\n🚀 Aspiring AI Engineer / Data Scientist"
+  },
+  {
+    "objectID": "about.html#technical-skills",
+    "href": "about.html#technical-skills",
+    "title": "About",
+    "section": "",
+    "text": "Python\nR Programming\nSQL\nPower Automate\nHTML/CSS\nData Visualization"
+  },
+  {
+    "objectID": "about.html#ai-automation-projects",
+    "href": "about.html#ai-automation-projects",
+    "title": "About",
+    "section": "AI & Automation Projects",
+    "text": "AI & Automation Projects\n\nSEAL Automation System\nBuilt workflow automation using Power Automate Desktop for: - Bulk records entry - Leadership appointment processing - CCA award management\n\n\nData Analytics Exploration\nWorked with R and visualization tools to analyze datasets and create meaningful insights."
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About",
+    "section": "",
+    "text": "📧 Email: 2502263@sit.singaporetech.edu.sg\n💼 GitHub: https://kimnewpsysk1t.github.io/kimbs-ac.github.io/"
   }
 ]

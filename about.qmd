@@ -1,9 +1,49 @@
 ---
 title: "About"
+page-layout: full
+format:
+  html:
+    theme: cosmo
+    toc: false
 ---
 
-About this site
+# Hi, I'm Kim Beom Su 👋
 
-```{r}
-1 + 1
-```
+I enjoy building automation workflows, exploring AI technologies, and developing data-driven solutions that improve efficiency and user experience.
+
+---
+
+## About Me
+
+- 🤖 Interested in AI & Machine Learning
+- ⚙️ Experience with Power Automate
+- 💻 Learning Data Engineering & Analytics
+- 🚀 Aspiring AI Engineer / Data Scientist
+
+---
+
+## Technical Skills
+
+- Python
+- R Programming
+- SQL
+- Power Automate
+- HTML/CSS
+- Data Visualization
+
+---
+
+## Featured Video
+
+<iframe width="100%" height="500"
+src="https://www.youtube.com/embed/rphrFDf00mk"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+---
+
+## Contact
+
+- 📧 Email: 2502263@sit.singaporetech.edu.sg
+- 💼 GitHub: https://kimnewpsysk1t.github.io/kimbs-ac.github.io/
